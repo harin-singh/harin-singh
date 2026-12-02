@@ -21,7 +21,7 @@ Example of systems I have designed and built in production.
 | [aws-incident-copilot](https://github.com/harin-singh/aws-incident-copilot) | Public | Bedrock + Strands agent that investigates EKS and ECS incidents through MCP tools, proposes fixes, and waits for human approval. Deploys to AgentCore with Terraform. |
 | [aws-network-mcp](https://github.com/harin-singh/aws-network-mcp) | Public | MCP server that walks a path hop by hop and tells an assistant why A cannot reach B: route tables, Transit Gateway routes, security groups, NACLs, VPN/BGP, DNS. |
 | [aws-hybrid-network-landing-zone](https://github.com/harin-singh/aws-hybrid-network-landing-zone) | Public | Terraform hub-and-spoke with segmented Transit Gateway route tables, Network Firewall inspection, hybrid DNS, and a BGP VPN to a simulated on-prem site. |
-| [eks-gitops-platform](https://github.com/harin-singh/eks-gitops-platform) | Private (PR open) | EKS with Argo CD app-of-apps, Karpenter, Kyverno, Argo Rollouts canaries, and 99.9% SLO burn-rate alerts. History starts in August 2024. |
+| [eks-gitops-platform](https://github.com/harin-singh/eks-gitops-platform) | Private | EKS with Argo CD app-of-apps, Karpenter, Kyverno, Argo Rollouts canaries, and 99.9% SLO burn-rate alerts. History starts in August 2024. |
 
 TODO: DevSecOps pipeline reference (keyless CI/CD to AWS with IaC, container, and secret scanning mapped to SOC 2 and PCI controls).
 
